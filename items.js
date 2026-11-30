@@ -7806,6 +7806,19 @@ window.GARBO_ITEMS = [
 "sat": 0.0
 },
 {
+"id": "a-s0d7yudb",
+"src": "plates/a-s0d7yudb.jpg",
+"w": 1800,
+"h": 966,
+"type": "image",
+"name": "S0D7YUDB.jpg",
+"c": "#7e7e7e",
+"mono": true,
+"hue": 0,
+"lum": 0.459,
+"sat": 0.0
+},
+{
 "id": "a-tumblr-owbl2kfgzw1wb4uc5o1-500",
 "src": "plates/a-tumblr-owbl2kfgzw1wb4uc5o1-500.mp4",
 "w": 500,
